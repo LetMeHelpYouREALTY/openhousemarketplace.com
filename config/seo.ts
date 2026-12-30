@@ -24,7 +24,7 @@ export const SEO_OPEN_HOUSES_TITLE =
   'Summerlin Las Vegas Open Houses | Weekend Tours & Private Showings' as const
 
 export const SEO_OPEN_HOUSES_DESCRIPTION =
-  "Browse Summerlin Las Vegas open houses and weekend home tours. Luxury homes, new construction, and family homes in Las Vegas's premier master-planned community. Schedule a private showing with Dr. Jan Duffy."
+  "Browse Summerlin Las Vegas open houses and weekend home tours. Luxury homes, new construction, and multi-bedroom homes in Las Vegas's premier master-planned community. Schedule a private showing with Dr. Jan Duffy."
 
 /** Section heading on homepage (featured listings strip) */
 export const SEO_FEATURED_OPEN_HOUSES_HEADING = 'Featured Summerlin Las Vegas Open Houses This Weekend' as const

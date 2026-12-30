@@ -19,7 +19,6 @@ const validZipCodes: Record<string, {
   neighborhoods: string[]
   schools: Array<{
     name: string
-    rating: number
     type: string
     distance: string
   }>
@@ -43,19 +42,16 @@ const validZipCodes: Record<string, {
     schools: [
       {
         name: 'Palo Verde High School',
-        rating: 9,
         type: 'Public High School',
         distance: 'Serving area'
       },
       {
         name: 'Doral Academy Red Rock',
-        rating: 8,
         type: 'Charter K-12',
         distance: '2.1 miles'
       },
       {
         name: 'Alexander Dawson School',
-        rating: 10,
         type: 'Private K-12',
         distance: '3.5 miles'
       }
@@ -92,19 +88,16 @@ const validZipCodes: Record<string, {
     schools: [
       {
         name: 'Palo Verde High School',
-        rating: 9,
         type: 'Public High School',
         distance: 'Serving area'
       },
       {
         name: 'Vista Middle School',
-        rating: 8,
         type: 'Public Middle School',
         distance: '1.2 miles'
       },
       {
         name: 'Doral Academy Red Rock',
-        rating: 8,
         type: 'Charter K-12',
         distance: '2.3 miles'
       }
@@ -141,14 +134,12 @@ const validZipCodes: Record<string, {
     schools: [
       {
         name: 'Adult Education Programs',
-        rating: 9,
         type: 'Community Programs',
         distance: 'On-site'
       },
       {
         name: 'Nearby Schools',
-        rating: 8,
-        type: 'For visiting family',
+        type: 'Check zoning with CCSD',
         distance: 'Various'
       }
     ],
@@ -275,7 +266,7 @@ export default async function ZipCodePage({ params }: ZipCodePageProps) {
               The real estate market in zip code {zipcode} offers diverse opportunities for buyers at various price points. 
               With a median home price of {zipData.marketStats.medianPrice} and an average of {zipData.marketStats.daysOnMarket} 
               days on market, this area represents a balanced market with strong demand and healthy appreciation trends. 
-              Whether you're seeking luxury estates, family homes, or investment properties, zip code {zipcode} provides 
+              Whether you're seeking luxury estates, multi-bedroom homes, or investment properties, zip code {zipcode} provides 
               excellent opportunities for real estate investment in Summerlin.
             </p>
             <h2 className="text-3xl font-bold text-gray-900 mb-4">Neighborhoods in {zipcode}</h2>
@@ -288,7 +279,7 @@ export default async function ZipCodePage({ params }: ZipCodePageProps) {
             </p>
             <h2 className="text-3xl font-bold text-gray-900 mb-4">Why Choose Zip Code {zipcode}?</h2>
             <p className="text-gray-700 leading-relaxed mb-4">
-              Purchasing real estate in zip code {zipcode} means investing in one of Summerlin's most well-established and 
+              Purchasing real estate in zip code {zipcode} means investing in one of Summerlin's most 
               desirable areas. This zip code offers convenient access to premier shopping at Downtown Summerlin, world-class 
               golf courses, nearby public schools, and the natural beauty of Red Rock Canyon. The combination of location, 
               amenities, and real estate value makes {zipcode} one of the smartest choices for buyers seeking properties 

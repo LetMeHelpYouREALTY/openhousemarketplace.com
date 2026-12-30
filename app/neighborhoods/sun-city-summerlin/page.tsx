@@ -39,19 +39,16 @@ const marketStats = {
 const schools = [
   {
     name: 'College of Southern Nevada',
-    rating: 8,
     type: 'Community College',
     distance: '3.5 miles'
   },
   {
     name: 'Lifetime Learning Center',
-    rating: 9,
     type: 'Adult Education',
     distance: 'On-site'
   },
   {
     name: 'Desert Vista Community Center',
-    rating: 9,
     type: 'Recreation Center',
     distance: 'On-site'
   }
@@ -90,7 +87,7 @@ export default function SunCitySummerlinPage() {
             <h2 className="text-3xl font-bold text-gray-900 mb-4">About Sun City Summerlin: Premier 55+ Active Adult Living</h2>
             <p className="text-gray-700 leading-relaxed mb-4">
               Sun City Summerlin stands as Las Vegas' premier 55+ active adult community, offering a resort-style lifestyle 
-              designed specifically for active adults seeking a vibrant, low-maintenance living environment. This well-established 
+              designed specifically for active adults seeking a vibrant, low-maintenance living environment. This mature, fully built-out 
               community features three championship golf courses, four expansive community centers, and over 80 social clubs 
               and activities that ensure residents always have opportunities for recreation, socializing, and personal growth. 
               For active adults seeking real estate in Summerlin, Sun City Summerlin offers an unparalleled combination of 
@@ -111,7 +108,7 @@ export default function SunCitySummerlinPage() {
             <h3 className="text-2xl font-semibold text-gray-900 mb-3">Real Estate Market in Sun City Summerlin</h3>
             <p className="text-gray-700 leading-relaxed mb-4">
               The real estate market in Sun City Summerlin offers excellent value for active adults seeking quality homes in 
-              a well-established, amenity-rich community. With a median home price of $525,000 and homes typically selling 
+              a fully built-out, amenity-rich community. With a median home price of $525,000 and homes typically selling 
               within 32 days, Sun City Summerlin represents strong value in the Summerlin real estate market. The community's 
               focus on low-maintenance living means homes are designed for ease of care, allowing residents to spend more 
               time enjoying the community's extensive amenities and less time on home maintenance.

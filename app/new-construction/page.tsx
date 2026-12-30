@@ -44,19 +44,16 @@ const marketStats = {
 const schools = [
   {
     name: 'New Summerlin Schools',
-    rating: 9,
     type: 'Public Schools',
     distance: 'Planned'
   },
   {
     name: 'Existing Nearby Public Schools',
-    rating: 9,
     type: 'Various Options',
     distance: 'Nearby'
   },
   {
     name: 'Future School Sites',
-    rating: 8,
     type: 'Development Plans',
     distance: 'In Progress'
   }
@@ -110,7 +107,7 @@ export default function NewConstructionPage() {
             <p className="text-gray-700 leading-relaxed mb-4">
               New construction in Summerlin means more than just a new home—it means the opportunity to customize your property, 
               select finishes and features that match your lifestyle, and enjoy the peace of mind that comes with builder 
-              warranties and modern construction standards. Whether you're seeking a luxury estate, a family home with modern 
+              warranties and modern construction standards. Whether you're seeking a luxury estate, a multi-bedroom home with modern 
               amenities, or an energy-efficient property designed for sustainability, Summerlin's new construction communities 
               offer options that meet every buyer&apos;s needs and preferences in today&apos;s Las Vegas real estate market.
             </p>

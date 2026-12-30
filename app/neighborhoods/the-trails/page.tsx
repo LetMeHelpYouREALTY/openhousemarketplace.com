@@ -7,9 +7,9 @@ import RelatedNeighborhoods from '@/components/RelatedNeighborhoods'
 import PageIndexingEnhancement from '@/components/PageIndexingEnhancement'
 
 export const metadata: Metadata = {
-  title: 'The Trails Summerlin | Homes for Sale in Established Family Neighborhood',
-  description: 'Explore homes for sale in The Trails, an established family neighborhood in Summerlin West. Discover mature landscaping, walkable streets, nearby public schools, and real estate opportunities in Las Vegas\' premier master-planned community.',
-  keywords: 'The Trails Summerlin, The Trails homes for sale, older neighborhood Summerlin, family homes Summerlin, mature trees neighborhood, The Trails real estate, Summerlin West homes, Las Vegas family neighborhood',
+  title: 'The Trails Summerlin | Homes for Sale, Mature Landscaping',
+  description: 'Explore homes for sale in The Trails, a Summerlin neighborhood with mature landscaping. Discover mature landscaping, walkable streets, nearby public schools, and real estate opportunities in Las Vegas\' premier master-planned community.',
+  keywords: 'The Trails Summerlin, The Trails homes for sale, older neighborhood Summerlin, mature trees neighborhood, The Trails real estate, Summerlin West homes',
   robots: {
     index: true,
     follow: true,
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     canonical: `${BASE_URL}/neighborhoods/the-trails`,
   },
   openGraph: {
-    title: 'The Trails Summerlin | Established Family Neighborhood',
+    title: 'The Trails Summerlin | Mature Landscaping, Trail Access',
     description: 'Discover The Trails, a Summerlin neighborhood with mature landscaping, trails, and nearby schools.',
     images: ['/images/the-trails-hero.jpg'],
     url: `${BASE_URL}/neighborhoods/the-trails`,
@@ -40,19 +40,16 @@ const marketStats = {
 const schools = [
   {
     name: 'Palo Verde High School',
-    rating: 9,
     type: 'Public High School',
     distance: '1.5 miles'
   },
   {
     name: 'Doral Academy Red Rock',
-    rating: 8,
     type: 'Charter K-12',
     distance: '2.3 miles'
   },
   {
     name: 'Vista Middle School',
-    rating: 8,
     type: 'Public Middle School',
     distance: '1.2 miles'
   }
@@ -90,7 +87,7 @@ export default function TheTrailsPage() {
           <div className="prose prose-lg max-w-none">
             <h2 className="text-3xl font-bold text-gray-900 mb-4">About The Trails Neighborhood in Summerlin</h2>
             <p className="text-gray-700 leading-relaxed mb-4">
-              The Trails is an established, neighborhood in Summerlin West that embodies the best of 
+              The Trails is an older neighborhood in Summerlin West that embodies the best of 
               master-planned community living. Known for its mature landscaping, tree-lined streets, and strong sense 
               of community, The Trails offers residents a peaceful, welcoming environment while maintaining convenient 
               access to all the amenities that make Summerlin one of Las Vegas' most desirable real estate markets.
@@ -98,9 +95,8 @@ export default function TheTrailsPage() {
             <p className="text-gray-700 leading-relaxed mb-4">
               This older neighborhood has matured beautifully over the years, with mature trees providing 
               natural shade and aesthetic appeal throughout the community. The Trails' walkable streets and extensive 
-              sidewalk network encourage residents to enjoy outdoor activities, from evening walks to children playing 
-              safely throughout the neighborhood. This combination of natural beauty and community-focused design makes 
-              The Trails a highly sought-after area for families looking to purchase               real estate in Summerlin.
+              sidewalk network encourage residents to enjoy outdoor activities, from evening walks to bike rides. This combination of 
+              mature trees and walkable streets makes The Trails a sought-after area in Summerlin.
             </p>
             <p className="text-gray-700 leading-relaxed mb-4">
               View <Link href="/open-houses" className="text-brand-teal font-semibold hover:underline">Summerlin open houses</Link> this weekend, including homes in The Trails.
@@ -108,32 +104,31 @@ export default function TheTrailsPage() {
             <RelatedNeighborhoods currentSlug="the-trails" className="mb-4" />
             <h3 className="text-2xl font-semibold text-gray-900 mb-3">Real Estate in The Trails</h3>
             <p className="text-gray-700 leading-relaxed mb-4">
-              The Trails real estate market offers excellent value for families seeking well-maintained homes in a 
+              The Trails real estate market offers excellent value for buyers seeking well-maintained homes in a 
               mature, older neighborhood. With a median home price of $695,000 and homes typically selling within 
               42 days, The Trails represents one of Summerlin's most stable and desirable real estate markets. The 
-              neighborhood features a variety of home styles and sizes, from spacious family homes to more modest 
+              neighborhood features a variety of home styles and sizes, from larger multi-bedroom homes to more modest 
               starter homes, ensuring there's something for every buyer in the Las Vegas real estate market.
             </p>
             <h3 className="text-2xl font-semibold text-gray-900 mb-3">Community Amenities & Lifestyle</h3>
             <p className="text-gray-700 leading-relaxed mb-4">
               Residents of The Trails enjoy access to numerous community amenities that enhance the quality of life in 
-              Summerlin. The neighborhood features its own community park, perfect for family gatherings, children's 
-              play, and outdoor recreation. The extensive Summerlin trail system provides direct access to over 250 
+              Summerlin. The neighborhood features its own community park, with space for gatherings, play, and outdoor recreation. The extensive Summerlin trail system provides direct access to over 250 
               miles of walking and biking trails, connecting The Trails to the broader Summerlin community and 
               providing residents with endless opportunities for outdoor activity.
             </p>
             <p className="text-gray-700 leading-relaxed mb-4">
               The Trails' proximity to Downtown Summerlin, just 8 minutes away, means residents have easy access to 
               shopping, dining, entertainment, and professional services. This convenience, combined with the 
-              neighborhood's peaceful residential character, creates an ideal balance of tranquility and accessibility 
-              that families value when choosing real estate in Summerlin West.
+              neighborhood's peaceful residential character, creates a balance of quiet streets and quick access 
+              to Summerlin West shopping.
             </p>
           </div>
         </div>
       </div>
       <HyperLocalNeighborhoodPage
         name="The Trails Summerlin"
-        description="The Trails is an established family neighborhood in Summerlin known for its mature landscaping, walkable streets, and strong sense of community. With well-maintained homes, nearby public schools, and convenient access to shopping and dining, this neighborhood offers an ideal setting for families seeking a settled, welcoming environment."
+        description="The Trails is a Summerlin neighborhood known for its mature landscaping, walkable streets, and trail access. It has well-maintained homes, nearby public schools (check zoning with CCSD), and convenient access to shopping and dining."
         marketStats={marketStats}
         schools={schools}
         amenities={amenities}

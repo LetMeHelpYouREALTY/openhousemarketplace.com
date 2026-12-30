@@ -19,7 +19,6 @@ interface MarketStats {
 
 interface SchoolInfo {
   name: string
-  rating: number
   type: string
   distance: string
 }
@@ -222,7 +221,7 @@ const HyperLocalNeighborhoodPage: React.FC<HyperLocalNeighborhoodPageProps> = ({
                       <div>
                         <div className="font-medium text-gray-900">{school.name}</div>
                         <div className="text-sm text-gray-600">{school.type}</div>
-                        <div className="text-sm text-gray-600">Rating: {school.rating}/10</div>
+                        <div className="text-sm text-gray-600">Check zoning with CCSD</div>
                         <div className="text-sm text-gray-600">{school.distance}</div>
                       </div>
                     </div>

@@ -44,19 +44,16 @@ const marketStats = {
 const schools = [
   {
     name: 'The Alexander Dawson School',
-    rating: 10,
     type: 'Private K-12',
     distance: 'Nearby'
   },
   {
     name: 'Faith Lutheran',
-    rating: 9,
     type: 'Private College Prep',
     distance: 'Close proximity'
   },
   {
     name: 'Nearby Public Schools',
-    rating: 9,
     type: 'Public Education',
     distance: 'Throughout Area'
   }

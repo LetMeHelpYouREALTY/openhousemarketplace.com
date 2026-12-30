@@ -43,7 +43,7 @@ function neighborhoodContent(
       },
       {
         question: `What schools serve ${name}?`,
-        answer: `School assignments vary by address within ${name}. Use our Schools page for CCSD Area 2 ratings, then confirm boundaries with the district before you buy.`,
+        answer: `School assignments vary by address within ${name}. Use our Schools page for CCSD Area 2 school names, then check zoning with CCSD before you buy.`,
       },
       {
         question: `Can I schedule a private showing in ${name}?`,
@@ -121,7 +121,7 @@ export const INDEXING_PAGE_CONTENT: Record<string, IndexingPageContent> = {
     faqs: [
       {
         question: 'What buyer tools does Open House Market Place offer?',
-        answer: 'Mortgage calculator, top-rated Summerlin schools guide, neighborhood discovery map, and links to MLS search and open houses.',
+        answer: 'Mortgage calculator, Summerlin schools guide, neighborhood discovery map, and links to MLS search and open houses.',
       },
       {
         question: 'Do I need pre-approval before using the buyer tools?',
@@ -192,7 +192,7 @@ export const INDEXING_PAGE_CONTENT: Record<string, IndexingPageContent> = {
       },
       {
         question: 'What zip codes are included in Summerlin West?',
-        answer: 'Primary corridors include 89135 (luxury west), 89138 (family and new construction), and 89144 (Sun City Summerlin 55+).',
+        answer: 'Primary corridors include 89135 (luxury west), 89138 (larger homes and new construction), and 89144 (Sun City Summerlin 55+).',
       },
       {
         question: 'Can I get a custom market analysis for my home?',
@@ -231,11 +231,11 @@ export const INDEXING_PAGE_CONTENT: Record<string, IndexingPageContent> = {
     ],
   },
   '/schools': {
-    speakableSummary: `Nearby public schools serving Summerlin West include CCSD Area 2 public schools, charter options like Doral Academy, and private schools. Compare ratings and boundaries before you buy.`,
+    speakableSummary: `Nearby public schools serving Summerlin West include CCSD Area 2 public schools, charter options like Doral Academy, and private schools. Check zoning with CCSD before you buy.`,
     faqs: [
       {
         question: 'What school district is Summerlin in?',
-        answer: 'Most of Summerlin West is in Clark County School District (CCSD) Area 2, with strong public, charter, and private options nearby.',
+        answer: 'Most of Summerlin West is in Clark County School District (CCSD) Area 2, with public, charter, and private options nearby.',
       },
       {
         question: 'How do I verify school zones for a listing?',
@@ -248,7 +248,7 @@ export const INDEXING_PAGE_CONTENT: Record<string, IndexingPageContent> = {
     ],
     relatedLinks: [
       { href: '/buyers', label: 'Buyer tools' },
-      { href: '/neighborhoods/summerlin-centre', label: 'Summerlin Centre (families)' },
+      { href: '/neighborhoods/summerlin-centre', label: 'Summerlin Centre' },
       ...CORE_LINKS,
     ],
   },
@@ -369,7 +369,7 @@ export const INDEXING_PAGE_CONTENT: Record<string, IndexingPageContent> = {
     ],
   },
   '/resources/lifestyle-guide': {
-    speakableSummary: `Summerlin lifestyle includes Downtown Summerlin shopping, 250+ miles of trails, Red Rock Canyon, golf, and family events—minutes from the Las Vegas Strip.`,
+    speakableSummary: `Summerlin lifestyle includes Downtown Summerlin shopping, 250+ miles of trails, Red Rock Canyon, golf, and community events—minutes from the Las Vegas Strip.`,
     faqs: [
       {
         question: 'What is there to do in Summerlin?',
@@ -377,7 +377,7 @@ export const INDEXING_PAGE_CONTENT: Record<string, IndexingPageContent> = {
       },
       {
         question: 'What amenities does Summerlin offer?',
-        answer: 'Yes. Parks, schools, sports programs, and master-planned amenities make Summerlin popular for families relocating to Las Vegas.',
+        answer: 'Parks, nearby schools, sports programs, trails, and master-planned amenities. Check zoning with CCSD for any address.',
       },
     ],
     relatedLinks: [
@@ -480,8 +480,8 @@ export const INDEXING_PAGE_CONTENT: Record<string, IndexingPageContent> = {
     speakableSummary: `Zip 89138 includes Summerlin Centre, The Trails, Willows, and Mesa Ridge—homes, parks, and Downtown Summerlin access.`,
     faqs: [
       {
-        question: 'Is 89138 good for families?',
-        answer: 'Yes. 89138 offers parks, CCSD schools, trails, and shopping—popular for move-up and new construction buyers.',
+        question: 'What is in 89138?',
+        answer: '89138 offers parks, CCSD schools, trails, and shopping—popular for move-up and new construction buyers.',
       },
       {
         question: 'Where is the Open House Market Place office?',
@@ -516,13 +516,13 @@ export const INDEXING_PAGE_CONTENT: Record<string, IndexingPageContent> = {
     'Mesa Ridge',
     'mesa-ridge',
     '89138',
-    'spacious family homes and large backyards'
+    'larger floor plans and large backyards'
   ),
   '/neighborhoods/regency': neighborhoodContent(
     'Regency',
     'regency',
     '89138',
-    'established streets and convenient Summerlin access'
+    'mature landscaping and convenient Summerlin access'
   ),
   '/neighborhoods/siena': neighborhoodContent(
     'Siena',

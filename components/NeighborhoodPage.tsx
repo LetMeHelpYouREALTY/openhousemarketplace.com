@@ -99,15 +99,15 @@ const NeighborhoodPage: React.FC<NeighborhoodPageProps> = ({ neighborhood }) => 
                   <div className="space-y-6">
                     <div className="bg-white p-6 rounded-lg shadow-sm border">
                       <h3 className="text-xl font-semibold text-gray-900 mb-2">Elementary Schools</h3>
-                      <p className="text-gray-600">Information about local elementary schools and ratings.</p>
+                      <p className="text-gray-600">Local elementary schools. Check zoning with CCSD.</p>
                     </div>
                     <div className="bg-white p-6 rounded-lg shadow-sm border">
                       <h3 className="text-xl font-semibold text-gray-900 mb-2">Middle Schools</h3>
-                      <p className="text-gray-600">Information about local middle schools and ratings.</p>
+                      <p className="text-gray-600">Local middle schools. Check zoning with CCSD.</p>
                     </div>
                     <div className="bg-white p-6 rounded-lg shadow-sm border">
                       <h3 className="text-xl font-semibold text-gray-900 mb-2">High Schools</h3>
-                      <p className="text-gray-600">Information about local high schools and ratings.</p>
+                      <p className="text-gray-600">Local high schools. Check zoning with CCSD.</p>
                     </div>
                   </div>
                 </div>

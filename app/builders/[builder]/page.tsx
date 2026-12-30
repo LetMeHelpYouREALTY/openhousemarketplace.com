@@ -19,7 +19,6 @@ const validBuilders: Record<string, {
   }
   schools: Array<{
     name: string
-    rating: number
     type: string
     distance: string
   }>
@@ -45,13 +44,11 @@ const validBuilders: Record<string, {
     schools: [
       {
         name: 'Nearby Public Schools',
-        rating: 9,
         type: 'Various Options',
         distance: 'Nearby'
       },
       {
         name: 'Private Schools',
-        rating: 10,
         type: 'Premium Education',
         distance: 'Accessible'
       }
@@ -89,13 +86,11 @@ const validBuilders: Record<string, {
     schools: [
       {
         name: 'CCSD Area 2 Schools',
-        rating: 8,
         type: 'Public Schools',
         distance: 'Serving communities'
       },
       {
         name: 'Charter Schools',
-        rating: 8,
         type: 'Charter Options',
         distance: 'Nearby'
       }
@@ -133,13 +128,11 @@ const validBuilders: Record<string, {
     schools: [
       {
         name: 'Nearby Public Schools',
-        rating: 9,
         type: 'Public Schools',
         distance: 'Excellent options'
       },
       {
         name: 'Educational Resources',
-        rating: 8,
         type: 'Various',
         distance: 'Nearby'
       }

@@ -190,7 +190,7 @@ export default function AboutPage() {
             </div>
 
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">Family Real Estate Services</h3>
+              <h3 className="text-xl font-semibold text-gray-900 mb-3">Relocation Buyer Services</h3>
               <p className="text-gray-700 leading-relaxed mb-4">
                 For buyers moving to Summerlin West, Dr. Jan Duffy offers specialized expertise in master-planned 
                 neighborhoods, school districts, and community amenities. Her deep knowledge of areas like Summerlin 
@@ -198,10 +198,9 @@ export default function AboutPage() {
                 their unique needs.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                Understanding that families have specific priorities when purchasing real estate in Las Vegas, Dr. Duffy 
-                provides guidance on school ratings, safety, parks, and recreational facilities. Her comprehensive approach 
-                to family real estate services makes relocating to Summerlin West a smooth and successful experience for 
-                families from across the country.
+                Dr. Duffy provides guidance on school zoning (check zoning with CCSD), parks, recreational facilities, 
+                and where to find public crime data, making relocating to Summerlin West a smooth experience for buyers 
+                from across the country.
               </p>
             </div>
           </div>

@@ -39,19 +39,16 @@ const marketStats = {
 const schools = [
   {
     name: 'Bonner Elementary School',
-    rating: 8,
     type: 'Public Elementary',
     distance: '1.5 miles'
   },
   {
     name: 'Faith Lutheran Middle & High',
-    rating: 9,
     type: 'Private 6-12',
     distance: '2.8 miles'
   },
   {
     name: 'West Career & Technical Academy',
-    rating: 10,
     type: 'Public Magnet',
     distance: '3.2 miles'
   }

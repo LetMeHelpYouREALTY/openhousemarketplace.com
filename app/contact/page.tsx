@@ -188,7 +188,7 @@ export default function ContactPage() {
               <p className="text-gray-700 leading-relaxed mb-4">
                 With 500+ homes sold and $127M+ in sales volume, Dr. Jan Duffy has established 
                 herself as one of the most successful real estate agents in the Las Vegas area. Her clients include 
-                first-time homebuyers, luxury property investors, and families relocating to Summerlin West from 
+                first-time homebuyers, luxury property investors, and buyers relocating to Summerlin West from 
                 across the country.
               </p>
               <p className="text-gray-700 leading-relaxed">

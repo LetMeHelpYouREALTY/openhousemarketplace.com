@@ -40,19 +40,16 @@ const marketStats = {
 const schools = [
   {
     name: 'Palo Verde High School',
-    rating: 9,
     type: 'Public High School',
     distance: '1.2 miles'
   },
   {
     name: 'Doral Academy Red Rock',
-    rating: 8,
     type: 'Charter K-12',
     distance: '2.1 miles'
   },
   {
     name: 'Alexander Dawson School',
-    rating: 10,
     type: 'Private K-12',
     distance: '3.5 miles'
   }

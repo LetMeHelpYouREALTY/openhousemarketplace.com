@@ -2,7 +2,7 @@ import { Metadata } from 'next'
 import { BASE_URL } from '@/lib/metadata-utils'
 
 import Link from 'next/link'
-import { School, Award, BookOpen, Users, Calendar } from 'lucide-react'
+import { School, BookOpen, Users, Calendar } from 'lucide-react'
 import StructuredData from '@/components/StructuredData'
 import PageIndexingEnhancement from '@/components/PageIndexingEnhancement'
 import CalendlyPopupLink from '@/components/CalendlyPopupLink'
@@ -10,8 +10,8 @@ import CalendlyPopupLink from '@/components/CalendlyPopupLink'
 export const revalidate = 86400 // ISR: revalidate daily
 
 export const metadata: Metadata = {
-  title: 'Summerlin West Schools | Top-Rated Education & CCSD Area 2',
-  description: 'Discover public schools in Summerlin West, Las Vegas. Comprehensive guide to CCSD Area 2 schools, private schools, charter schools, ratings, boundaries, and performance data for families moving to Las Vegas\' premier master-planned community.',
+  title: 'Summerlin West Schools | CCSD Area 2, Private & Charter',
+  description: 'Discover public schools in Summerlin West, Las Vegas. Comprehensive guide to CCSD Area 2 schools, private schools, charter schools, and how to check school zoning by address.',
   keywords: 'Summerlin schools, CCSD Area 2, Las Vegas schools, nearby public schools Summerlin, Summerlin West schools, nearby public schools Las Vegas, Summerlin school districts, CCSD Area 2 schools, Summerlin education',
   robots: {
     index: true,
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     canonical: `${BASE_URL}/schools`,
   },
   openGraph: {
-    title: 'Summerlin West Schools | Top-Rated Education Options',
+    title: 'Summerlin West Schools | Public, Private & Charter',
     description: 'Explore nearby public schools serving Summerlin West, Las Vegas.',
     images: ['/images/schools-hero.jpg'],
     url: `${BASE_URL}/schools`,
@@ -37,7 +37,6 @@ export default function SchoolsPage() {
     {
       name: 'Palo Verde High School',
       type: 'Public High School',
-      rating: 9,
       grades: '9-12',
       enrollment: 2400,
       distance: 'Central Summerlin',
@@ -46,7 +45,6 @@ export default function SchoolsPage() {
     {
       name: 'Doral Academy Red Rock',
       type: 'Charter K-12',
-      rating: 8,
       grades: 'K-12',
       enrollment: 1800,
       distance: 'Red Rock Area',
@@ -55,7 +53,6 @@ export default function SchoolsPage() {
     {
       name: 'Alexander Dawson School',
       type: 'Private K-12',
-      rating: 10,
       grades: 'K-12',
       enrollment: 500,
       distance: 'Red Rock Area',
@@ -64,7 +61,6 @@ export default function SchoolsPage() {
     {
       name: 'Eldorado High School',
       type: 'Public High School',
-      rating: 7,
       grades: '9-12',
       enrollment: 2200,
       distance: 'Eastern Summerlin',
@@ -77,7 +73,7 @@ export default function SchoolsPage() {
       <StructuredData 
         type="WebPage"
         data={{
-          name: 'Summerlin West Schools | Top-Rated Education & CCSD Area 2',
+          name: 'Summerlin West Schools | CCSD Area 2, Private & Charter',
           description: 'Discover public schools in Summerlin West, Las Vegas. Comprehensive guide to CCSD Area 2 schools, private schools, and charter schools.',
         }}
       />
@@ -91,7 +87,7 @@ export default function SchoolsPage() {
               Summerlin West Schools
             </h1>
             <p className="text-xl text-gray-200">
-              Top-Rated Education in Las Vegas' Premier Community
+              Public, Charter, and Private Schools Near Summerlin West
             </p>
           </div>
         </div>
@@ -101,29 +97,12 @@ export default function SchoolsPage() {
       <div className="max-w-6xl mx-auto px-4 py-12">
         {/* Introduction */}
         <div className="bg-white rounded-lg shadow-md p-8 mb-8">
-          <h2 className="text-3xl font-bold text-gray-900 mb-4">Excellent Education Options in Summerlin West</h2>
+          <h2 className="text-3xl font-bold text-gray-900 mb-4">Schools Near Summerlin West</h2>
           <p className="text-gray-700 leading-relaxed mb-4 text-lg">
-            Summerlin West is served by some of the highest-rated schools in the Clark County 
-            School District (CCSD) Area 2, along with excellent private and charter school options. 
-            Families moving to the area can choose from top-performing public schools, innovative 
-            charter schools, and prestigious private institutions that consistently rank among the 
-            best in Nevada. The quality of education in Summerlin West is one of the primary reasons 
-            why families choose to make this premier master-planned community their home.
-          </p>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            The community's commitment to education is reflected in strong test scores, high graduation 
-            rates, and comprehensive academic and extracurricular programs that prepare students for 
-            college and beyond. CCSD Area 2, which encompasses Summerlin West, consistently ranks 
-            among the top-performing school districts in the Las Vegas area, making it an ideal location 
-            for families prioritizing quality education.
-          </p>
-          <p className="text-gray-700 leading-relaxed">
-            Whether you're looking for public schools with exceptional academic programs, charter schools 
-            with specialized curricula, or private institutions offering personalized education, Summerlin 
-            West provides families with access to some of the finest educational opportunities in Las 
-            Vegas. The combination of nearby schools, and community amenities 
-            makes Summerlin West the premier choice for families seeking the best in Las Vegas real estate 
-            and education.
+            Summerlin West is served by Clark County School District (CCSD) Area 2 schools, 
+            including Palo Verde High School and Eldorado High School, plus charter options such as 
+            Doral Academy Red Rock and private schools such as Alexander Dawson School. School 
+            assignment depends on the street address, so check zoning with CCSD for any home you consider.
           </p>
         </div>
 
@@ -135,10 +114,6 @@ export default function SchoolsPage() {
                 <div>
                   <h3 className="text-2xl font-bold text-gray-900 mb-1">{school.name}</h3>
                   <p className="text-gray-600">{school.type}</p>
-                </div>
-                <div className="flex items-center bg-brand-mint text-brand-plum px-3 py-1 rounded-full">
-                  <Award className="h-4 w-4 mr-1" />
-                  <span className="font-semibold">{school.rating}/10</span>
                 </div>
               </div>
 
@@ -176,33 +151,21 @@ export default function SchoolsPage() {
 
         {/* CCSD Area 2 */}
         <div className="bg-white rounded-lg shadow-md p-8 mb-8">
-          <h2 className="text-3xl font-bold text-gray-900 mb-6">CCSD Area 2: Excellence in Education</h2>
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">CCSD Area 2</h2>
           
           <div className="mb-6">
             <p className="text-gray-700 leading-relaxed mb-4">
-              Summerlin West falls within CCSD Area 2, one of the most highly-regarded school districts 
-              in Nevada. Known for its strong academic performance, well-funded programs, and exceptional 
-              educational outcomes, CCSD Area 2 consistently ranks among the top-performing school districts 
-              in the state. This distinction makes Summerlin West an attractive destination for families 
-              seeking quality education alongside premium real estate opportunities.
-            </p>
-            <p className="text-gray-700 leading-relaxed mb-4">
-              The success of CCSD Area 2 schools is driven by several key factors: dedicated educators, 
-              comprehensive curriculum offerings, strong community support, and investment in educational 
-              resources. These elements combine to create an educational environment that prepares students 
-              for success in college, careers, and life beyond the classroom.
+              Summerlin West falls within CCSD Area 2. Programs differ by campus; the lists below show 
+              program types offered at schools in the area. Check zoning with CCSD for a specific address.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div>
-              <h3 className="text-xl font-semibold text-gray-900 mb-3">Academic Excellence</h3>
+              <h3 className="text-xl font-semibold text-gray-900 mb-3">Programs Offered</h3>
               <ul className="space-y-2 text-gray-700">
-                <li>• High graduation rates exceeding state averages</li>
-                <li>• Strong AP and honors programs preparing students for college</li>
-                <li>• Excellent teacher-to-student ratios ensuring personalized attention</li>
-                <li>• Comprehensive STEM and arts programs</li>
-                <li>• High college acceptance rates</li>
+                <li>• AP and honors courses</li>
+                <li>• STEM and arts programs</li>
               </ul>
             </div>
             <div>
@@ -227,14 +190,12 @@ export default function SchoolsPage() {
               Understanding school boundaries is essential when purchasing real estate in Summerlin West. 
               School zones are determined by your specific address within the community, and boundaries can 
               vary even within the same neighborhood. Working with a knowledgeable Las Vegas real estate agent 
-              like Dr. Jan Duffy ensures you understand which schools serve specific properties and can make 
-              informed decisions about your family's educational priorities.
+              like Dr. Jan Duffy ensures you understand which schools serve specific properties.
             </p>
             <p className="text-gray-700 leading-relaxed mb-4">
               Each zip code area in Summerlin West is served by different combinations of schools. Whether 
-              you're looking at properties in zip code 89135, 89138, or 89144, understanding the school 
-              boundaries helps you find the perfect home in the right school district for your children's 
-              educational needs.
+              you're looking at properties in zip code 89135, 89138, or 89144, checking the school 
+              boundaries shows which schools are zoned for a specific home.
             </p>
           </div>
 
@@ -271,35 +232,22 @@ export default function SchoolsPage() {
             <div>
               <h3 className="text-xl font-semibold text-gray-900 mb-3">Private Schools in Summerlin West</h3>
               <p className="text-gray-700 leading-relaxed mb-4">
-                For families seeking private education, Summerlin West offers access to some of the finest 
-                private schools in Las Vegas. Institutions like Alexander Dawson School provide exceptional 
-                educational experiences with small class sizes, individualized attention, and comprehensive 
-                college preparation programs. Private schools in the area typically offer rigorous academic 
-                curricula, extensive extracurricular opportunities, and a focus on character development.
-              </p>
-              <p className="text-gray-700 leading-relaxed">
-                While private schools require tuition, many families find the investment worthwhile for the 
-                personalized education, enhanced resources, and college preparation these institutions provide. 
-                The proximity of top-tier private schools is another factor that makes Summerlin West real 
-                estate attractive to families prioritizing education.
+                Private schools near Summerlin West include Alexander Dawson School, which offers small class 
+                sizes and college preparation programs. Private schools require tuition and their own admissions 
+                process; contact each school directly.
               </p>
             </div>
 
             <div>
               <h3 className="text-xl font-semibold text-gray-900 mb-3">Charter Schools & Specialized Programs</h3>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Charter schools like Doral Academy Red Rock offer families alternative educational approaches 
-                within the public school system. These schools often focus on specialized curricula, such as 
-                STEM education, arts integration, or college preparation, providing families with additional 
-                choices for their children's education. Charter schools in CCSD Area 2 consistently perform 
-                well and offer innovative programs that complement traditional public school options.
+                Charter schools like Doral Academy Red Rock are public schools with their own curricula, such as 
+                STEM education, arts integration, or college preparation. Charter enrollment is separate from 
+                address-based zoning; check each school's enrollment process.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                The variety of educational options available to families in Summerlin West—from top-rated 
-                public schools to specialized charter schools and prestigious private institutions—ensures 
-                that buyers can compare campuses by address. This diversity of 
-                options, combined with the high quality of all educational institutions in the area, makes 
-                Summerlin West an ideal location for families focused on education.
+                Buyers can compare public, charter, and private campuses by address. Check zoning with CCSD 
+                for any home you consider.
               </p>
             </div>
           </div>
@@ -307,8 +255,8 @@ export default function SchoolsPage() {
 
         {/* CTA */}
         <div className="bg-brand-teal rounded-lg shadow-md p-8 text-center text-white">
-          <h2 className="text-3xl font-bold mb-4">Find the Perfect Home Near Nearby public schools</h2>
-          <p className="text-xl mb-6">Let us help you find a home in the right school district for your family.</p>
+          <h2 className="text-3xl font-bold mb-4">Find a Home Near the Schools You Want</h2>
+          <p className="text-xl mb-6">We can show you which schools are zoned for a specific address. Check zoning with CCSD.</p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link
               href="/contact"

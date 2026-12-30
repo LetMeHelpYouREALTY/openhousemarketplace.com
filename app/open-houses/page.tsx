@@ -52,19 +52,16 @@ const marketStats = {
 const schools = [
   {
     name: 'Summerlin School District',
-    rating: 9,
     type: 'Public Schools',
     distance: 'Various Locations'
   },
   {
     name: 'Private Schools',
-    rating: 9,
     type: 'Private Education',
     distance: 'Multiple Options'
   },
   {
     name: 'Charter Schools',
-    rating: 8,
     type: 'Charter Options',
     distance: 'Throughout Summerlin'
   }
@@ -118,7 +115,7 @@ export default function OpenHousesPage() {
             <p className="text-gray-700 leading-relaxed mb-4">
               Open houses in Summerlin offer buyers the chance to explore properties at their own pace, ask questions, and 
               get a real sense of the home's layout, condition, and neighborhood. From luxury properties in The Ridges to 
-              family homes in Summerlin Centre, our curated selection of open houses showcases the diversity and quality of 
+              multi-bedroom homes in Summerlin Centre, our curated selection of open houses showcases the diversity and quality of 
               real estate available throughout Summerlin. Working with an experienced real estate agent like Dr. Jan Duffy 
               ensures you make the most of open house visits, with expert guidance on property evaluation, market insights, 
               and next steps in the home buying process.
@@ -214,7 +211,7 @@ export default function OpenHousesPage() {
       </p>
       <HyperLocalNeighborhoodPage
         name={SEO_PRIMARY_KEYWORD}
-        description="Explore Summerlin Las Vegas open houses this weekend—from luxury estates to family homes—with curated listings, search tools, and private showings with Dr. Jan Duffy. Real-time updates and local market context for every property."
+        description="Explore Summerlin Las Vegas open houses this weekend—from luxury estates to multi-bedroom homes—with curated listings, search tools, and private showings with Dr. Jan Duffy. Real-time updates and local market context for every property."
         heroHeadingLevel="h2"
         marketStats={marketStats}
         schools={schools}

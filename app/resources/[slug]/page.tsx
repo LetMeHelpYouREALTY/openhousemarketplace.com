@@ -168,8 +168,8 @@ const validResources: Record<string, {
         <section>
           <h2 className="text-2xl font-bold text-gray-900 mb-4">Activities</h2>
           <p className="text-gray-600 leading-relaxed">
-            From parks and playgrounds to youth sports programs and community events, Summerlin is 
-            designed for families to enjoy an active, connected lifestyle.
+            From parks and playgrounds to youth sports programs and community events, Summerlin has 
+            250+ miles of trails and parks throughout its villages.
           </p>
         </section>
       </div>
@@ -388,7 +388,7 @@ export default async function ResourcePage({ params }: ResourcePageProps) {
             characteristics, and what makes each community special.
           </p>
           <p className="text-gray-700 leading-relaxed mb-4">
-            Whether you're exploring new construction opportunities, searching for the perfect family home, or investing 
+            Whether you're exploring new construction opportunities, searching for a multi-bedroom home, or investing 
             in luxury real estate, working with an experienced Summerlin real estate professional ensures you have the 
             guidance and expertise needed to make confident real estate decisions. Dr. Duffy's comprehensive knowledge 
             of Summerlin neighborhoods, builders, schools, and market trends provides clients with a significant 
