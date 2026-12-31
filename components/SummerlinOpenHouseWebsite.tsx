@@ -212,8 +212,12 @@ const SummerlinOpenHouseWebsite = () => {
       {/* Short testimonial strip */}
       <section className="bg-gray-50 py-8 sm:py-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <p className="text-lg text-gray-700 italic max-w-2xl mx-auto mb-2">
-            &ldquo;Dr. Jan found us the perfect home in The Ridges within 2 weeks. Her market knowledge is incredible!&rdquo; — Sarah & Mike Johnson
+          <p className="text-lg text-gray-700 max-w-2xl mx-auto mb-2">
+            Read Dr. Jan&apos;s client reviews on{' '}
+            <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer" className="text-brand-teal font-semibold hover:underline">
+              Realtor.com
+            </a>{' '}
+            (4.9 from 51 reviews, December 2026).
           </p>
           <Link href="/review-us" className="text-brand-teal font-semibold hover:underline">
             Read more reviews

@@ -322,8 +322,7 @@ export default function AboutPage() {
               <h3 className="text-xl font-semibold text-gray-900 mb-3">Client Testimonials & Success Stories</h3>
               <p className="text-gray-700 leading-relaxed mb-4">
                 The success of Dr. Jan Duffy as a Summerlin West real estate agent is best reflected in the satisfaction 
-                of her clients. With over 1,000 happy clients and countless referrals, her reputation for excellence speaks 
-                for itself. Clients consistently praise her professionalism, market knowledge, negotiation skills, and 
+                of her clients. Clients consistently praise her professionalism, market knowledge, negotiation skills, and 
                 personalized approach to real estate services.
               </p>
               <p className="text-gray-700 leading-relaxed">
